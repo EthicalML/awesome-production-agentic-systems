@@ -108,6 +108,7 @@ Please review our [CONTRIBUTING.md](https://github.com/EthicalML/awesome-product
 * [IntellAgent](https://github.com/plurai-ai/intellagent) ![](https://img.shields.io/github/stars/plurai-ai/intellagent.svg?cacheSeconds=86400) - IntellAgent is an advanced multi-agent framework that transforms the evaluation and optimization of conversational agents.
 * [Judgeval](https://github.com/JudgmentLabs/judgeval) ![](https://img.shields.io/github/stars/JudgmentLabs/judgeval.svg?cacheSeconds=86400) - Judgeval is an open-source framework for agent behavior monitoring. Judgeval offers a toolkit to track and judge agent behavior in online and offline setups, enabling you to convert interaction data from production/test environments into improved agents.
 * [Manifest](https://github.com/mnfst/manifest) ![](https://img.shields.io/github/stars/mnfst/manifest.svg?cacheSeconds=86400) - Manifest is open-source observability for AI agents. Track costs, tokens, messages, and performance — entirely on your machine.
+* [traceroot](https://github.com/traceroot-ai/traceroot) ![](https://img.shields.io/github/stars/traceroot-ai/traceroot.svg?cacheSeconds=86400) - traceroot is an open-source platform that continuously improves AI agents. It traces every model and tool call, runs LLM-judge detectors that flag failing production runs, and runs evals against datasets.
 
 ## Agent Protocols
 

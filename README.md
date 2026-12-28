@@ -159,5 +159,6 @@ Please review our [CONTRIBUTING.md](https://github.com/EthicalML/awesome-product
 ## Agent Interfaces
 
 * [A2UI](https://github.com/google/A2UI) ![](https://img.shields.io/github/stars/google/A2UI.svg?cacheSeconds=86400) - A2UI is a framework for building agent-to-UI interactions.
+* [Alook](https://alook.ai) ![](https://img.shields.io/github/stars/alookai/alook.svg?cacheSeconds=86400) - Open-source (Apache-2.0) multiplayer team chat interface and workspace connecting local AI coding agents (Claude Code, Codex, OpenCode, Cursor) with human teammates across desktop, web, and mobile.
 * [Chat UI](https://github.com/huggingface/chat-ui) ![](https://img.shields.io/github/stars/huggingface/chat-ui.svg?cacheSeconds=86400) - Chat UI is an open-source web application framework that provides the frontend interface and backend infrastructure for building conversational AI chatbots, serving as the codebase behind their HuggingChat platform.
 * [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ![](https://img.shields.io/github/stars/comfyanonymous/ComfyUI.svg?cacheSeconds=86400) - ComfyUI is a node-based interface and inference engine for generative AI, specifically designed to work with Stable Diffusion and other AI models. It allows users to create complex workflows for image, video, and other content generation through a visual, graph-like interface.

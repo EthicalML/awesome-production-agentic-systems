@@ -107,7 +107,7 @@ Please review our [CONTRIBUTING.md](https://github.com/EthicalML/awesome-product
 * [AgentOps](https://github.com/AgentOps-AI/agentops) ![](https://img.shields.io/github/stars/AgentOps-AI/agentops.svg?cacheSeconds=86400) - AgentOps helps developers build, evaluate, and monitor AI agents from prototype to production.
 * [IntellAgent](https://github.com/plurai-ai/intellagent) ![](https://img.shields.io/github/stars/plurai-ai/intellagent.svg?cacheSeconds=86400) - IntellAgent is an advanced multi-agent framework that transforms the evaluation and optimization of conversational agents.
 * [Judgeval](https://github.com/JudgmentLabs/judgeval) ![](https://img.shields.io/github/stars/JudgmentLabs/judgeval.svg?cacheSeconds=86400) - Judgeval is an open-source framework for agent behavior monitoring. Judgeval offers a toolkit to track and judge agent behavior in online and offline setups, enabling you to convert interaction data from production/test environments into improved agents.
-* [Manifest](https://github.com/mnfst/manifest) ![](https://img.shields.io/github/stars/mnfst/manifest.svg?cacheSeconds=86400) - Manifest is open-source observability for AI agents. Track costs, tokens, messages, and performance — entirely on your machine.
+* [Manifest](https://github.com/mnfst/manifest) ![](https://img.shields.io/github/stars/mnfst/manifest.svg?cacheSeconds=86400) - Manifest is an open-source, self-hosted LLM gateway for AI agents. It logs every request and tracks costs and tokens across providers.
 
 ## Agent Protocols
 
